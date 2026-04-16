@@ -1,0 +1,16 @@
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\bin\Debug\net8.0\UniversityManager.Data.deps.json
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\bin\Debug\net8.0\UniversityManager.Data.dll
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\bin\Debug\net8.0\UniversityManager.Data.pdb
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\bin\Debug\net8.0\UniversityManager.Core.dll
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\bin\Debug\net8.0\UniversityManager.Core.pdb
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\UniversityManager.Data.csproj.AssemblyReference.cache
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\UniversityManager.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\UniversityManager.Data.AssemblyInfoInputs.cache
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\UniversityManager.Data.AssemblyInfo.cs
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\UniversityManager.Data.csproj.CoreCompileInputs.cache
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\UniversityManager.Data.sourcelink.json
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\Universi.CD6C3A8F.Up2Date
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\UniversityManager.Data.dll
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\refint\UniversityManager.Data.dll
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\UniversityManager.Data.pdb
+C:\Users\huynguyen\source\repos\UniversityManager\UniversityManager.Data\obj\Debug\net8.0\ref\UniversityManager.Data.dll
